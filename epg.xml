@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="sx-unicom-epg" generator-info-url="local" source-info-name="山西联通IPTV+山西广电+央视+公共EPG" date="20261230085820 +0800">
+<tv generator-info-name="sx-unicom-epg" generator-info-url="local" source-info-name="山西联通IPTV+山西广电+央视+公共EPG" date="20261230090646 +0800">
   <channel id="CCTV1">
     <display-name>CCTV-1 综合</display-name>
     <display-name>CCTV1</display-name>
@@ -8667,49 +8667,49 @@
     <title lang="zh">我和我的三个姐姐(12)</title>
   </programme>
   <programme start="20261231052900 +0800" stop="20261231052940 +0800" channel="CCTV8">
-    <title lang="zh">我和我的三个姐姐12/38</title>
+    <title lang="zh">我和我的三个姐姐第12集</title>
   </programme>
   <programme start="20261231052940 +0800" stop="20261231061500 +0800" channel="CCTV8">
     <title lang="zh">我和我的三个姐姐(13)</title>
   </programme>
   <programme start="20261231061500 +0800" stop="20261231061540 +0800" channel="CCTV8">
-    <title lang="zh">我和我的三个姐姐13/38</title>
+    <title lang="zh">我和我的三个姐姐第13集</title>
   </programme>
   <programme start="20261231061540 +0800" stop="20261231070400 +0800" channel="CCTV8">
     <title lang="zh">我和我的三个姐姐(14)</title>
   </programme>
   <programme start="20261231070400 +0800" stop="20261231070425 +0800" channel="CCTV8">
-    <title lang="zh">我和我的三个姐姐14/38</title>
+    <title lang="zh">我和我的三个姐姐第14集</title>
   </programme>
   <programme start="20261231070425 +0800" stop="20261231075300 +0800" channel="CCTV8">
     <title lang="zh">我和我的三个姐姐(15)</title>
   </programme>
   <programme start="20261231075300 +0800" stop="20261231075310 +0800" channel="CCTV8">
-    <title lang="zh">我和我的三个姐姐15/38</title>
+    <title lang="zh">我和我的三个姐姐第15集</title>
   </programme>
   <programme start="20261231075310 +0800" stop="20261231080000 +0800" channel="CCTV8">
     <title lang="zh">风与潮(3)</title>
   </programme>
   <programme start="20261231080000 +0800" stop="20261231084840 +0800" channel="CCTV8">
-    <title lang="zh">风与潮3/31</title>
+    <title lang="zh">风与潮第3集</title>
   </programme>
   <programme start="20261231084840 +0800" stop="20261231094500 +0800" channel="CCTV8">
     <title lang="zh">风与潮(4)</title>
   </programme>
   <programme start="20261231094500 +0800" stop="20261231094525 +0800" channel="CCTV8">
-    <title lang="zh">风与潮4/31</title>
+    <title lang="zh">风与潮第4集</title>
   </programme>
   <programme start="20261231094525 +0800" stop="20261231104200 +0800" channel="CCTV8">
     <title lang="zh">风与潮(5)</title>
   </programme>
   <programme start="20261231104200 +0800" stop="20261231104210 +0800" channel="CCTV8">
-    <title lang="zh">风与潮5/31</title>
+    <title lang="zh">风与潮第5集</title>
   </programme>
   <programme start="20261231104210 +0800" stop="20261231113200 +0800" channel="CCTV8">
     <title lang="zh">风与潮(6)</title>
   </programme>
   <programme start="20261231113200 +0800" stop="20261231113240 +0800" channel="CCTV8">
-    <title lang="zh">风与潮6/31</title>
+    <title lang="zh">风与潮第6集</title>
   </programme>
   <programme start="20261231113240 +0800" stop="20261231113700 +0800" channel="CCTV8">
     <title lang="zh">插花</title>
@@ -8721,7 +8721,7 @@
     <title lang="zh">风与潮(7)</title>
   </programme>
   <programme start="20261231122300 +0800" stop="20261231122325 +0800" channel="CCTV8">
-    <title lang="zh">风与潮7/31</title>
+    <title lang="zh">风与潮第7集</title>
   </programme>
   <programme start="20261231122325 +0800" stop="20261231123900 +0800" channel="CCTV8">
     <title lang="zh">星推荐</title>
@@ -8739,7 +8739,7 @@
     <title lang="zh">小城良方(18)</title>
   </programme>
   <programme start="20261231142900 +0800" stop="20261231142950 +0800" channel="CCTV8">
-    <title lang="zh">小城良方18/29</title>
+    <title lang="zh">小城良方第18集</title>
   </programme>
   <programme start="20261231142950 +0800" stop="20261231152400 +0800" channel="CCTV8">
     <title lang="zh">小城良方(19)</title>
@@ -8751,7 +8751,7 @@
     <title lang="zh">小城良方(20)</title>
   </programme>
   <programme start="20261231161900 +0800" stop="20261231161920 +0800" channel="CCTV8">
-    <title lang="zh">小城良方20/29</title>
+    <title lang="zh">小城良方第20集</title>
   </programme>
   <programme start="20261231161920 +0800" stop="20261231162400 +0800" channel="CCTV8">
     <title lang="zh">插花</title>
@@ -8763,7 +8763,7 @@
     <title lang="zh">亲爱的孩子们(40)</title>
   </programme>
   <programme start="20261231171400 +0800" stop="20261231171435 +0800" channel="CCTV8">
-    <title lang="zh">亲爱的孩子们40/40</title>
+    <title lang="zh">亲爱的孩子们第40集</title>
   </programme>
   <programme start="20261231171435 +0800" stop="20261231172400 +0800" channel="CCTV8">
     <title lang="zh">插花</title>
@@ -8775,7 +8775,7 @@
     <title lang="zh">人世间(1)</title>
   </programme>
   <programme start="20261231181900 +0800" stop="20261231181950 +0800" channel="CCTV8">
-    <title lang="zh">人世间1/58</title>
+    <title lang="zh">人世间第1集</title>
   </programme>
   <programme start="20261231181950 +0800" stop="20261231182800 +0800" channel="CCTV8">
     <title lang="zh">星推荐</title>
@@ -8787,13 +8787,13 @@
     <title lang="zh">人世间(2)</title>
   </programme>
   <programme start="20261231191800 +0800" stop="20261231191845 +0800" channel="CCTV8">
-    <title lang="zh">人世间2/58</title>
+    <title lang="zh">人世间第2集</title>
   </programme>
   <programme start="20261231191845 +0800" stop="20261231192500 +0800" channel="CCTV8">
     <title lang="zh">星推荐</title>
   </programme>
   <programme start="20261231192500 +0800" stop="20261231193000 +0800" channel="CCTV8">
-    <title lang="zh">本集提要-心诉-28/30</title>
+    <title lang="zh">本集提要-心诉-第28集</title>
   </programme>
   <programme start="20261231193000 +0800" stop="20261231202715 +0800" channel="CCTV8">
     <title lang="zh">心诉28/30</title>
@@ -8820,22 +8820,22 @@
     <title lang="zh">广州风云(32)</title>
   </programme>
   <programme start="20270101000530 +0800" stop="20270101005130 +0800" channel="CCTV8">
-    <title lang="zh">隐身的名字14/31</title>
+    <title lang="zh">隐身的名字第14集</title>
   </programme>
   <programme start="20270101005130 +0800" stop="20270101013730 +0800" channel="CCTV8">
-    <title lang="zh">隐身的名字15/31</title>
+    <title lang="zh">隐身的名字第15集</title>
   </programme>
   <programme start="20270101013730 +0800" stop="20270101022330 +0800" channel="CCTV8">
-    <title lang="zh">隐身的名字16/31</title>
+    <title lang="zh">隐身的名字第16集</title>
   </programme>
   <programme start="20270101022330 +0800" stop="20270101030930 +0800" channel="CCTV8">
-    <title lang="zh">隐身的名字17/31</title>
+    <title lang="zh">隐身的名字第17集</title>
   </programme>
   <programme start="20270101030930 +0800" stop="20270101035530 +0800" channel="CCTV8">
-    <title lang="zh">隐身的名字18/31</title>
+    <title lang="zh">隐身的名字第18集</title>
   </programme>
   <programme start="20270101035530 +0800" stop="20270101044130 +0800" channel="CCTV8">
-    <title lang="zh">隐身的名字19/31</title>
+    <title lang="zh">隐身的名字第19集</title>
   </programme>
   <programme start="20270101044130 +0800" stop="20270101045920 +0800" channel="CCTV8">
     <title lang="zh">插花-2022-4</title>
@@ -37245,5 +37245,96 @@
     <display-name>中央新影-老故事</display-name>
     <display-name>中央新影老故事</display-name>
     <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E8%80%81%E6%95%85%E4%BA%8B.png" />
+  </channel>
+  <channel id="CCTV4欧洲">
+    <display-name>CCTV-4 中文国际(欧洲)</display-name>
+    <display-name>CCTV4欧洲</display-name>
+    <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4%E6%AC%A7%E6%B4%B2.png" />
+  </channel>
+  <channel id="CCTV4美洲">
+    <display-name>CCTV-4 中文国际(美洲)</display-name>
+    <display-name>CCTV4美洲</display-name>
+    <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/CCTV4%E7%BE%8E%E6%B4%B2.png" />
+  </channel>
+  <channel id="CGTN西语">
+    <display-name>CGTN 西班牙语</display-name>
+    <display-name>CGTN西语</display-name>
+    <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E8%A5%BF%E8%AF%AD.png" />
+  </channel>
+  <channel id="CGTN阿语">
+    <display-name>CGTN 阿拉伯语</display-name>
+    <display-name>CGTN阿语</display-name>
+    <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/CGTN%E9%98%BF%E8%AF%AD.png" />
+  </channel>
+  <channel id="中央新影发现之旅">
+    <display-name>中央新影-发现之旅</display-name>
+    <display-name>中央新影发现之旅</display-name>
+    <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E5%8F%91%E7%8E%B0%E4%B9%8B%E6%97%85.png" />
+  </channel>
+  <channel id="汽摩">
+    <display-name>汽摩频道</display-name>
+    <display-name>汽摩</display-name>
+    <icon src="https://ghproxy.net/https://raw.githubusercontent.com/fanmingming/live/main/tv/%E6%B1%BD%E6%91%A9.png" />
+  </channel>
+  <channel id="同步课堂">
+    <display-name>同步课堂</display-name>
+  </channel>
+  <channel id="大同教育">
+    <display-name>大同教育</display-name>
+  </channel>
+  <channel id="娄烦电视台">
+    <display-name>娄烦电视台</display-name>
+  </channel>
+  <channel id="山西焦煤电视台">
+    <display-name>山西焦煤电视台</display-name>
+  </channel>
+  <channel id="晋中公共">
+    <display-name>晋中公共</display-name>
+  </channel>
+  <channel id="晋中寿阳新闻">
+    <display-name>晋中寿阳新闻</display-name>
+  </channel>
+  <channel id="晋中昔阳电视台">
+    <display-name>晋中昔阳电视台</display-name>
+  </channel>
+  <channel id="晋中灵石综合">
+    <display-name>晋中灵石综合</display-name>
+  </channel>
+  <channel id="朔州-1">
+    <display-name>朔州1</display-name>
+    <display-name>朔州-1</display-name>
+  </channel>
+  <channel id="朔州-2">
+    <display-name>朔州2</display-name>
+    <display-name>朔州-2</display-name>
+  </channel>
+  <channel id="运城-1">
+    <display-name>运城1</display-name>
+    <display-name>运城-1</display-name>
+  </channel>
+  <channel id="运城-2">
+    <display-name>运城2</display-name>
+    <display-name>运城-2</display-name>
+  </channel>
+  <channel id="运城盐湖频道">
+    <display-name>运城盐湖频道</display-name>
+  </channel>
+  <channel id="运城稷山电视台">
+    <display-name>运城稷山电视台</display-name>
+  </channel>
+  <channel id="长治屯留电视台">
+    <display-name>长治屯留电视台</display-name>
+  </channel>
+  <channel id="长治潞州电视台">
+    <display-name>长治潞州电视台</display-name>
+  </channel>
+  <channel id="长治长钢电视台">
+    <display-name>长治长钢电视台</display-name>
+  </channel>
+  <channel id="阳泉平定综合">
+    <display-name>阳泉平定综合</display-name>
+  </channel>
+  <channel id="监控">
+    <display-name>监控</display-name>
   </channel>
 </tv>
